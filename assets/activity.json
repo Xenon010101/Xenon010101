@@ -3,42 +3,12 @@
   "source": "https://github.com/Xenon010101",
   "period": "GitHub past-year contribution window",
   "from": "2025-11-23",
-  "through": "2026-11-28",
-  "updated": "2026-11-28",
+  "through": "2026-11-29",
+  "updated": "2026-11-29",
   "contributions": 4765,
   "pull_requests": 2032,
   "reviews": 7,
   "weeks": [
-    [
-      {
-        "date": "2025-11-23",
-        "count": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      }
-    ],
     [
       {
         "date": "2025-11-30",
@@ -1596,6 +1566,12 @@
       },
       {
         "date": "2026-11-28",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
         "count": 0
       }
     ]
